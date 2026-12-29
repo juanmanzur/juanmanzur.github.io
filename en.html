@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Manzur, mathematician | Operator Theory and the Riemann Hypothesis</title>
+<meta name="description" content="Academic page of Juan Manzur (Juan Carlos Manzur Villa), mathematician. Operator theory, linear dynamics and spaces of analytic functions, and their relation to the Riemann Hypothesis.">
+<link rel="canonical" href="https://juanmanzur.github.io/en.html">
+<link rel="alternate" hreflang="es" href="https://juanmanzur.github.io/">
+<link rel="alternate" hreflang="en" href="https://juanmanzur.github.io/en.html">
+<link rel="alternate" hreflang="x-default" href="https://juanmanzur.github.io/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://juanmanzur.github.io/en.html","inLanguage":"en","mainEntity":{"@type":"Person","name":"Juan Manzur","alternateName":"Juan Carlos Manzur Villa","jobTitle":"Mathematician","url":"https://juanmanzur.github.io/","affiliation":[{"@type":"CollegeOrUniversity","name":"Universidad del Atlántico"},{"@type":"CollegeOrUniversity","name":"Universidad del Norte"}],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Universidade Estadual de Campinas (UNICAMP)"},{"@type":"CollegeOrUniversity","name":"Universidad del Atlántico"}],"sameAs":["https://orcid.org/0000-0003-3659-6574","https://scholar.google.com/citations?user=HHnM_fYAAAAJ"]}}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23341B43'/%3E%3Cg fill='none' stroke-width='2.5' stroke-linejoin='round'%3E%3Cpath stroke='%23F09E78' d='M0 17Q8 5 16 17T32 17'/%3E%3Cpath stroke='%23F8DAB8' d='M0 25Q8 6 16 25Q24 6 32 25'/%3E%3C/g%3E%3C/svg%3E">
+<meta name="theme-color" content="#341B43">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]})"></script>
+<style>
+:root{
+  --ciruela:#341B43; --tinta:#2B1836; --gris:#66546F; --linea:#DDD0E3; --bruma:#F5F0F7; --coral:#A8384A; --arena:#F3C9A6; --lila:#D9C8E2;
+  --titulos:"Young Serif",Georgia,serif; --texto:"Work Sans",Arial,sans-serif;
+  --lado:clamp(1.25rem,6vw,5rem); --ancho:72rem;
+  --margen:max(var(--lado),calc(50% - var(--ancho)/2));
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:#fff;color:var(--tinta);font:400 1.125rem/1.6 var(--texto)}
+a{color:var(--coral);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+h1,h2{font-family:var(--titulos);font-weight:400}
+
+.portada{background:var(--ciruela);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;min-height:clamp(36rem,92vh,50rem)}
+.portada :focus-visible,#contact :focus-visible{outline-color:var(--arena)}
+nav{grid-area:1/1/2/3;z-index:1;padding:1.25rem var(--margen) 0}
+nav ul{display:flex;flex-wrap:wrap;gap:0 1.75rem;list-style:none;margin:0;padding:0}
+nav a{color:#fff;text-decoration:none;font-size:1rem;font-weight:500;line-height:2.75rem;display:block}
+nav a:hover{text-decoration:underline}
+.idioma{margin-left:auto}
+.idioma a{border:1px solid var(--lila);border-radius:.4rem;padding:0 .85rem;line-height:2.25rem;margin-top:.25rem}
+.presentacion,.leyenda{padding-left:max(var(--lado),calc(100% - var(--ancho)/2));padding-right:1.5rem}
+.presentacion{grid-area:2/1;align-self:center;padding-top:2rem;padding-bottom:2rem}
+h1{font-size:clamp(2.35rem,5.8vw,4.6rem);line-height:1.02;margin:0 0 1.25rem}
+.presentacion p{margin:0;font-size:clamp(1.0625rem,1.6vw,1.25rem);line-height:1.5;max-width:34rem;text-wrap:pretty}
+.presentacion .cargo{color:var(--arena);font-size:clamp(1rem,1.35vw,1.0625rem);line-height:1.6;margin-bottom:1.25rem}
+.relieve{grid-area:1/2/4/3;position:relative}
+.relieve img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.leyenda{grid-area:3/1;margin:0;padding-bottom:2.5rem;color:var(--lila);font-size:1rem;line-height:1.5}
+
+section{padding:4.5rem var(--margen) 0}
+#background{padding-bottom:5rem}
+.nombre{color:var(--gris);font-size:1rem;margin:-.75rem 0 1.75rem}
+h2{font-size:2.125rem;line-height:1.1;margin:0 0 1.5rem}
+h3{font-size:1.125rem;line-height:1.3;margin:0 0 .75rem;font-weight:600}
+.columnas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.5rem 4.5rem}
+p{margin:0 0 1rem;text-wrap:pretty}
+.columnas p:last-child{margin-bottom:0}
+.lista{list-style:none;margin:0;padding:0}
+.lista>li{padding:1.1rem 0;border-top:1px solid var(--linea)}
+.breve>li{padding:.8rem 0}
+.area{font-weight:500;display:inline-block;padding-bottom:.15rem;border-bottom:2px solid var(--coral)}
+.temas{list-style:disc;margin:.9rem 0 0;padding-left:1.35rem}
+.temas li{padding:.3rem 0 .3rem .2rem}
+.temas li::marker{color:var(--coral)}
+.publicaciones>li{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:0 1.75rem;padding:1.5rem 0;color:var(--gris)}
+.publicaciones+h3{margin-top:2.5rem}
+.obra{font-weight:600;display:block;line-height:1.35;color:var(--tinta);margin-bottom:.25rem}
+.publicaciones .obra{font-size:1.25rem;text-decoration:none;text-wrap:pretty}
+.publicaciones .obra:hover{color:var(--coral);text-decoration:underline}
+.revista{font-style:italic}
+.enlaces{display:flex;flex-wrap:wrap;gap:0 1.4rem;font-size:1rem;line-height:2.25rem}
+summary{cursor:pointer;font-size:1rem;font-weight:500;line-height:2.25rem;color:var(--coral);width:max-content;max-width:100%}
+details p{margin:.4rem 0 0;padding:1rem 1.25rem;background:var(--bruma);color:var(--tinta);font-size:1.0625rem;max-width:52rem}
+
+#contact{background:var(--ciruela);color:#fff;padding-bottom:3rem}
+#contact a{color:#fff;overflow-wrap:anywhere}
+#contact h3{color:var(--arena)}
+#contact .lista>li{border-color:#5B3F6C}
+footer{background:var(--ciruela);color:var(--lila);padding:0 var(--margen) 2.5rem;font-size:1rem}
+
+@media (max-width:56rem){
+  section{padding-top:3.25rem}
+  .columnas{grid-template-columns:minmax(0,1fr)}
+}
+/* solo en pantallas de celular el relieve pasa debajo del texto */
+@media (max-width:39rem){
+  h1{font-size:2.9rem}
+  .portada{grid-template-columns:minmax(0,1fr);grid-template-rows:none;min-height:0}
+  nav,.presentacion,.relieve,.leyenda{grid-area:auto}
+  nav{padding-top:.75rem}
+  .presentacion,.leyenda{padding-left:var(--lado);padding-right:var(--lado)}
+  .presentacion{padding-bottom:0}
+  .relieve{height:clamp(19rem,62vw,26rem)}
+  .leyenda{padding-bottom:2rem}
+}
+@media (max-width:34rem){.publicaciones>li{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.portada,#contact,footer{background:none;color:#000;min-height:0}.presentacion .cargo,.leyenda,#contact a,#contact h3{color:#000}.relieve,nav{display:none}}
+</style>
+</head>
+<body>
+<!-- Versión en inglés de index.html: al cambiar un texto aquí, cambiarlo también allá -->
+
+<header class="portada">
+  <nav aria-label="Sections">
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#background">Background</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="idioma"><a href="./" lang="es" hreflang="es">Español</a></li>
+    </ul>
+  </nav>
+  <div class="presentacion">
+    <!-- EDITAR: nombre, cargo y frase de presentación -->
+    <h1>Juan Manzur</h1>
+    <p class="cargo">Adjunct Professor<br>Universidad del Atlántico and Universidad del Norte, Colombia</p>
+    <p>I study reformulations of the Riemann Hypothesis and weighted composition operators on Hilbert spaces of holomorphic functions.</p>
+  </div>
+  <div class="relieve"><img src="relieve.svg" alt="Relief of the modulus of the Riemann zeta function, drawn as mountain-shaped lines. The front line drops to zero at seven white dots."></div>
+  <p class="leyenda">Relief of \(|\zeta(\sigma+it)|\). The front line is the critical line, \({\sigma=\tfrac12}\), and the white dots are the first seven nontrivial zeros.</p>
+</header>
+
+<main>
+  <section id="research" aria-labelledby="t-inv">
+    <h2 id="t-inv">Research</h2>
+    <div class="columnas">
+      <!-- EDITAR: descripción general y línea de investigación -->
+      <div>
+      <p>I work on the connection between operator theory and the Riemann Hypothesis, starting from the Nyman–Beurling and Báez-Duarte criteria in Hardy spaces.</p>
+      <p>I also study dynamical properties of composition operators and weighted composition operators on Hilbert spaces of holomorphic functions, such as the Hardy, weighted Bergman and Paley–Wiener spaces.</p>
+      </div>
+      <div>
+      <h3>Research area</h3>
+      <ul class="lista breve">
+        <li><span class="area">Operator theory</span>
+          <ul class="temas">
+            <li>Riemann Hypothesis and Hardy spaces</li>
+            <li>Weighted composition operators</li>
+            <li>Linear dynamics</li>
+          </ul>
+        </li>
+      </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications" aria-labelledby="t-pub">
+    <h2 id="t-pub">Publications</h2>
+    <div>
+      <!-- EDITAR: copiar un bloque <li> por cada trabajo, del más reciente al más antiguo -->
+      <h3>Published article</h3>
+      <ul class="lista publicaciones">
+        <li>
+          <span>2023</span>
+          <div>
+          <a class="obra" href="https://doi.org/10.1016/j.jmaa.2023.127261">A weighted composition semigroup related to three open problems</a>
+          Juan Manzur, Waleed Noor and Charles F. Santos. <span class="revista">Journal of Mathematical Analysis and Applications</span> 525 (2023), 127261.
+          <div class="enlaces"><a href="https://doi.org/10.1016/j.jmaa.2023.127261">Journal</a><a href="https://arxiv.org/abs/2111.05398">arXiv:2111.05398</a></div>
+          <details><summary>Abstract</summary><p>We study the semigroup \(W_nf(z)=(1+z+\cdots+z^{n-1})f(z^n)\) on \(H^2\): its cyclic vectors, its spectra, and its invariant and reducing subspaces. Several basic questions about this semigroup turn out to be equivalent to the Riemann Hypothesis, and we obtain generalizations of the Báez-Duarte criterion.</p></details>
+          </div>
+        </li>
+      </ul>
+      <h3>Preprints</h3>
+      <ul class="lista publicaciones">
+        <li>
+          <span>2026</span>
+          <div>
+          <a class="obra" href="https://arxiv.org/abs/2612.19951">Cyclic and Hilbert–Schmidt weighted composition operators on Paley–Wiener spaces</a>
+          Ben-Hur Eidt, Juan Manzur, Charles F. Santos and Osmar R. Severiano. Preprint.
+          <div class="enlaces"><a href="https://arxiv.org/abs/2612.19951">arXiv:2612.19951</a><a href="https://arxiv.org/pdf/2612.19951">PDF</a></div>
+          <details><summary>Abstract</summary><p>We determine which bounded weighted composition operators on Paley–Wiener spaces are Hilbert–Schmidt, together with their norm, and which are cyclic; none is supercyclic. As a consequence, we identify those that are normal, self-adjoint, unitary or complex symmetric.</p></details>
+          </div>
+        </li>
+        <li>
+          <span>2026</span>
+          <div>
+          <a class="obra" href="https://arxiv.org/abs/2611.03924">A Hardy space approximation supporting zero-free half-planes for the ζ-function</a>
+          Juan Manzur and Gustavo Quintero. Preprint.
+          <div class="enlaces"><a href="https://arxiv.org/abs/2611.03924">arXiv:2611.03924</a><a href="https://arxiv.org/pdf/2611.03924">PDF</a></div>
+          <details><summary>Abstract</summary><p>By a theorem of Bagchi, the Riemann Hypothesis is equivalent to being able to approximate \(1/s\) by certain functions built from \(\zeta\). We study the formal Möbius expansion in the spaces \(H^2(\mathbb{C}_\alpha)\), where its convergence forces \(\zeta\) to have no zeros in the half-plane \(\mathrm{Re}(s)>\alpha\). We prove that it converges for every \(\alpha>1\) and compute the error up to \(n=10^6\).</p></details>
+          </div>
+        </li>
+        <li>
+          <span>2026</span>
+          <div>
+          <a class="obra" href="https://arxiv.org/abs/2610.03568">A Hardy-space operator acting on ζ-zeros</a>
+          Juan Manzur and Waleed Noor. Preprint.
+          <div class="enlaces"><a href="https://arxiv.org/abs/2610.03568">arXiv:2610.03568</a><a href="https://arxiv.org/pdf/2610.03568">PDF</a></div>
+          <details><summary>Abstract</summary><p>We construct a bounded operator \(T\) on \(H^2\) with the following property: if the closed span of the functions \(h_k\) is invariant under \(T\), then either the Riemann Hypothesis holds or there is an infinite progression of zeros of \(\zeta\).</p></details>
+          </div>
+        </li>
+        <li>
+          <span>2026</span>
+          <div>
+          <a class="obra" href="https://arxiv.org/abs/2603.02442">Li–Yorke chaotic weighted composition operators on Hardy and weighted Bergman spaces over the unit disk</a>
+          Carlos F. Álvarez, João R. Carmo and Juan Manzur. Preprint.
+          <div class="enlaces"><a href="https://arxiv.org/abs/2603.02442">arXiv:2603.02442</a><a href="https://arxiv.org/pdf/2603.02442">PDF</a></div>
+          <details><summary>Abstract</summary><p>Under natural conditions on the space, we prove that a weighted composition operator is Li–Yorke chaotic if and only if its powers are not uniformly bounded, and we give the analogous criterion for mean chaos in terms of absolute Cesàro boundedness. We apply the results to Hardy and weighted Bergman spaces.</p></details>
+          </div>
+        </li>
+        <li>
+          <span>2025</span>
+          <div>
+          <a class="obra" href="https://arxiv.org/abs/2507.03625">On the dynamics of a semigroup and its relation with the Riemann Hypothesis</a>
+          Carlos F. Álvarez and Juan Manzur. Preprint.
+          <div class="enlaces"><a href="https://arxiv.org/abs/2507.03625">arXiv:2507.03625</a><a href="https://arxiv.org/pdf/2507.03625">PDF</a></div>
+          <details><summary>Abstract</summary><p>We prove that the adjoints \(W_n^*\) of the weighted composition semigroup, for \(n\ge 2\), are Devaney chaotic, frequently hypercyclic and mixing, and we discuss the relation with the Riemann Hypothesis and invariant subspaces.</p></details>
+          </div>
+        </li>
+        <li>
+          <span>2022</span>
+          <div>
+          <a class="obra" href="https://arxiv.org/abs/2203.05030">Orthogonality questions in the Hardy space related to ζ-zeros</a>
+          Francisco Calderaro, Juan Manzur, Waleed Noor and Charles Santos. Preprint.
+          <div class="enlaces"><a href="https://arxiv.org/abs/2203.05030">arXiv:2203.05030</a><a href="https://arxiv.org/pdf/2203.05030">PDF</a></div>
+          <details><summary>Abstract</summary><p>We analyze the orthogonal complement in \(H^2\) of the span of the functions \(h_k\): its size and dimension give information about the zeros of \(\zeta\). We also prove that this family has a complete biorthogonal sequence.</p></details>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="teaching" aria-labelledby="t-doc">
+    <h2 id="t-doc">Teaching</h2>
+    <div class="columnas">
+      <!-- EDITAR: cursos y materiales -->
+      <ul class="lista">
+        <li><span class="obra">Universidad del Atlántico</span>Hardy Spaces, Mathematical Analysis, Differential Equations, Calculus III, Set Theory, Geometry and Foundations of Mathematics.</li>
+      </ul>
+      <ul class="lista">
+        <li><span class="obra">Universidad del Norte</span>Calculus I, II and III, Differential Equations and Linear Algebra.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="background" aria-labelledby="t-tra">
+    <h2 id="t-tra">Background</h2>
+    <p class="nombre">Full name: Juan Carlos Manzur Villa</p>
+    <div class="columnas">
+      <!-- EDITAR: cargos y formación, del más reciente al más antiguo -->
+      <div>
+      <h3>Experience</h3>
+      <ul class="lista">
+        <li><span class="obra">Universidad del Atlántico</span>Adjunct Professor, February 2025 – present</li>
+        <li><span class="obra">Universidad del Norte</span>Adjunct Professor, July 2024 – present</li>
+        <li><span class="obra">Liceo de Cervantes, Barranquilla</span>Full-time teacher, July 2022 – December 2024</li>
+        <li><span class="obra">Universidade Estadual de Campinas (UNICAMP), Brazil</span>Graduate teaching assistant, 2019 – 2021</li>
+      </ul>
+      </div>
+      <div>
+      <h3>Education</h3>
+      <ul class="lista">
+        <li><span class="obra">PhD in Mathematics, 2018 – 2022</span>Universidade Estadual de Campinas (UNICAMP), Brazil. Thesis: <i>A weighted composition semigroup related to the Riemann hypothesis</i>. Advisor: Waleed Noor.</li>
+        <li><span class="obra">Master’s in Mathematics, 2016 – 2018</span>Universidade Estadual de Campinas (UNICAMP), Brazil. Master’s thesis: <i lang="pt">A abordagem de Nyman–Beurling para a hipótese de Riemann</i>. Advisor: Waleed Noor.</li>
+        <li><span class="obra">Bachelor’s in Mathematics, 2016</span>Universidad del Atlántico, Colombia. Undergraduate thesis: <i lang="es">Marcos en los espacios de Krein. Estudio comparativo con los espacios de Hilbert</i>. Advisor: Boris Lora Castro.</li>
+      </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="t-con">
+    <h2 id="t-con">Contact</h2>
+    <div class="columnas">
+      <!-- EDITAR: correos y perfiles académicos -->
+      <div>
+      <h3>Email</h3>
+      <ul class="lista breve">
+        <li>Universidad del Atlántico: <a href="mailto:jcmanzur@mail.uniatlantico.edu.co">jcmanzur@mail.uniatlantico.edu.co</a></li>
+        <li>Universidad del Norte: <a href="mailto:jcmanzur@uninorte.edu.co">jcmanzur@uninorte.edu.co</a></li>
+      </ul>
+      </div>
+      <div>
+      <h3>Academic profiles</h3>
+      <ul class="lista breve">
+        <li><a href="https://scholar.google.com/citations?user=HHnM_fYAAAAJ&amp;hl=en">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0003-3659-6574">ORCID 0000-0003-3659-6574</a></li>
+        <li><a href="https://arxiv.org/search/?query=Manzur%2C+Juan&amp;searchtype=author">arXiv</a></li>
+      </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Last updated: December 2026.</footer>
+
+</body>
+</html>
