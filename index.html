@@ -54,6 +54,7 @@ p{margin:0 0 1rem}
 .lista>li{padding:1.1rem 0;border-top:1px solid var(--linea)}
 .lista>li:first-child{border-top:0;padding-top:0}
 .breve>li{padding:.5rem 0}
+.contenido a{overflow-wrap:anywhere}
 .obra{font-weight:600;display:block;line-height:1.35}
 .revista{font-style:italic}
 .enlaces{display:flex;flex-wrap:wrap;gap:.1rem 1.25rem;margin-top:.25rem}
@@ -205,14 +206,23 @@ footer{padding:1.5rem var(--margen) 2.5rem;color:var(--gris);font-size:1rem}
   <section id="contacto" aria-labelledby="t-con">
     <h2 id="t-con">Contacto</h2>
     <div class="contenido">
-      <!-- EDITAR: correo institucional y perfiles académicos -->
-      <p><span class="pendiente">Correo institucional</span></p>
-      <p><span class="pendiente">Perfiles: ORCID, Google Scholar, arXiv, ResearchGate</span></p>
+      <!-- EDITAR: correos y perfiles académicos -->
+      <h3>Correo</h3>
+      <ul class="lista breve">
+        <li>Universidad del Atlántico: <a href="mailto:jcmanzur@mail.uniatlantico.edu.co">jcmanzur@mail.uniatlantico.edu.co</a></li>
+        <li>Universidad del Norte: <a href="mailto:jcmanzur@uninorte.edu.co">jcmanzur@uninorte.edu.co</a></li>
+      </ul>
+      <h3>Perfiles académicos</h3>
+      <ul class="lista breve">
+        <li><a href="https://scholar.google.com/citations?user=HHnM_fYAAAAJ&amp;hl=es">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0000-0003-3659-6574">ORCID 0000-0003-3659-6574</a></li>
+        <li><a href="https://arxiv.org/search/?query=Manzur%2C+Juan&amp;searchtype=author">arXiv</a></li>
+      </ul>
     </div>
   </section>
 </main>
 
-<footer>Página en construcción.</footer>
+<footer>Última actualización: diciembre de 2026.</footer>
 
 <script>
 (function(){
