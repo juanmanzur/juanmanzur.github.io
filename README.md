@@ -1,2 +1,3 @@
-# juanmanzur112193-ship-it.github.io
-Página académica personal
+# juanmanzur.github.io
+
+Página académica personal: https://juanmanzur.github.io
