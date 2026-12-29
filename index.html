@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página personal | Matemáticas</title>
+<meta name="description" content="Página académica personal: investigación, publicaciones y docencia en matemáticas.">
+<!-- Quitar esta línea cuando la página tenga la información definitiva -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FFD21F'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%231C2B8F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700&family=STIX+Two+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true}]})"></script>
+<style>
+:root{
+  --amarillo:#FFD21F; --ultramar:#1C2B8F; --tinta:#171C3A; --gris:#555C7D; --linea:#CDD2E6; --bruma:#EEF0F9;
+  --titulos:"Schibsted Grotesk",Arial,sans-serif; --texto:"STIX Two Text","Times New Roman",serif;
+  --margen:clamp(1.25rem,5vw,4.5rem);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:#fff;color:var(--tinta);font:400 1.1875rem/1.6 var(--texto)}
+a{color:var(--ultramar);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--ultramar);outline-offset:3px}
+h1,h2,h3,nav,summary{font-family:var(--titulos)}
+
+.portada{background:var(--amarillo);padding:1.5rem var(--margen) 3rem}
+nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem;list-style:none;margin:0;padding:0;font-size:1rem;font-weight:500}
+nav a{color:var(--tinta);text-decoration:none;display:inline-block;padding:.35rem 0}
+nav a:hover{text-decoration:underline}
+.presentacion{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:3rem;align-items:center;max-width:76rem;margin-top:2.5rem}
+h1{font-size:clamp(2.75rem,6.5vw,5.25rem);line-height:.98;letter-spacing:-.03em;font-weight:700;margin:0 0 1.5rem;text-wrap:balance}
+.presentacion p{margin:0 0 .75rem;max-width:34rem;font-size:1.3125rem;line-height:1.45}
+figure{margin:0}
+#disco{display:block;width:100%;max-width:29rem;margin:0 auto;height:auto;touch-action:none;cursor:grab}
+#disco:active{cursor:grabbing}
+figcaption{max-width:29rem;margin:.75rem auto 0;font-size:1rem;line-height:1.45}
+
+main{padding:0 var(--margen);max-width:calc(76rem + 2*var(--margen))}
+section{display:grid;grid-template-columns:13rem minmax(0,42rem);gap:1rem 3rem;padding:3.75rem 0;border-bottom:1px solid var(--linea)}
+section:last-child{border-bottom:0}
+h2{font-size:1.625rem;line-height:1.15;letter-spacing:-.015em;margin:0;font-weight:700}
+h3{font-size:1.1875rem;line-height:1.3;margin:2.5rem 0 .75rem;font-weight:700}
+.contenido>:first-child{margin-top:0}
+.contenido>:last-child{margin-bottom:0}
+p{margin:0 0 1rem}
+.lista{list-style:none;margin:0;padding:0}
+.lista>li{padding:1.1rem 0;border-top:1px solid var(--linea)}
+.lista>li:first-child{border-top:0;padding-top:0}
+.obra{font-weight:600;display:block;line-height:1.35}
+.revista{font-style:italic}
+.enlaces{display:flex;flex-wrap:wrap;gap:.1rem 1.25rem;margin-top:.25rem}
+.apagado{color:var(--gris)}
+details{margin-top:.35rem}
+summary{cursor:pointer;font-size:1rem;font-weight:500;color:var(--ultramar);width:max-content;max-width:100%}
+details p{margin:.6rem 0 0;padding:1rem 1.15rem;background:var(--bruma)}
+.pendiente{background:var(--bruma);box-shadow:0 0 0 .18em var(--bruma);color:var(--gris)}
+.portada .pendiente{background:none;box-shadow:none;color:inherit}
+footer{padding:1.5rem var(--margen) 2.5rem;color:var(--gris);font-size:1rem}
+
+@media (max-width:52rem){
+  .presentacion{grid-template-columns:minmax(0,1fr);gap:2.25rem;margin-top:2rem}
+  section{grid-template-columns:minmax(0,1fr);padding:2.75rem 0}
+  #disco,figcaption{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.portada{background:none}figure,nav{display:none}}
+</style>
+</head>
+<body>
+
+<header class="portada">
+  <nav aria-label="Secciones">
+    <ul>
+      <li><a href="#investigacion">Investigación</a></li>
+      <li><a href="#publicaciones">Publicaciones</a></li>
+      <li><a href="#docencia">Docencia</a></li>
+      <li><a href="#trayectoria">Trayectoria</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+  <div class="presentacion">
+    <div>
+      <!-- EDITAR: nombre, cargo y frase de presentación -->
+      <h1><span class="pendiente">Nombre y apellido</span></h1>
+      <p><span class="pendiente">Cargo, departamento y universidad.</span></p>
+      <p><span class="pendiente">Una o dos frases sobre el área de las matemáticas en la que trabajas.</span></p>
+    </div>
+    <figure>
+      <svg id="disco" viewBox="-1.13 -1.13 2.26 2.26" tabindex="0" role="application"
+           aria-label="Disco unidad con la órbita de un punto. Usa las flechas del teclado para mover el punto."></svg>
+      <figcaption>Arrastra el punto \(z\) dentro del disco unidad: los demás son sus iterados bajo \(\varphi(z)=\dfrac{z+a}{1+az}\), con \(a=\tfrac{3}{10}\).</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+  <section id="investigacion" aria-labelledby="t-inv">
+    <h2 id="t-inv">Investigación</h2>
+    <div class="contenido">
+      <!-- EDITAR: descripción general y líneas de trabajo -->
+      <p><span class="pendiente">Resumen de tu investigación en un párrafo, para alguien que no es de tu área.</span></p>
+      <h3>Líneas de trabajo</h3>
+      <ul class="lista">
+        <li><span class="obra"><span class="pendiente">Primera línea</span></span><span class="pendiente">Qué problema estudias y por qué interesa.</span></li>
+        <li><span class="obra"><span class="pendiente">Segunda línea</span></span><span class="pendiente">Qué problema estudias y por qué interesa.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="publicaciones" aria-labelledby="t-pub">
+    <h2 id="t-pub">Publicaciones</h2>
+    <div class="contenido">
+      <!-- EDITAR: copiar un bloque <li> por cada trabajo -->
+      <h3>Artículos publicados</h3>
+      <ul class="lista">
+        <li>
+          <span class="obra"><span class="pendiente">Título del artículo</span></span>
+          <span class="pendiente">Autores.</span> <span class="pendiente revista">Revista, volumen, año, páginas.</span>
+          <div class="enlaces apagado"><span class="pendiente">Enlace a la revista</span><span class="pendiente">arXiv</span></div>
+          <details><summary>Resumen</summary><p>Aquí va el resumen del artículo. Se pueden escribir fórmulas, por ejemplo \(C_\varphi f=f\circ\varphi\).</p></details>
+        </li>
+      </ul>
+      <h3>Preprints y trabajos sometidos</h3>
+      <ul class="lista">
+        <li><span class="obra"><span class="pendiente">Título del preprint</span></span><span class="pendiente">Autores, año y enlace a arXiv.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="docencia" aria-labelledby="t-doc">
+    <h2 id="t-doc">Docencia</h2>
+    <div class="contenido">
+      <!-- EDITAR: cursos y materiales -->
+      <ul class="lista">
+        <li><span class="obra"><span class="pendiente">Nombre del curso</span></span><span class="pendiente">Universidad, periodo y enlace al material si lo hay.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="trayectoria" aria-labelledby="t-tra">
+    <h2 id="t-tra">Trayectoria</h2>
+    <div class="contenido">
+      <!-- EDITAR: cargos y formación, del más reciente al más antiguo -->
+      <ul class="lista">
+        <li><span class="obra"><span class="pendiente">Cargo actual</span></span><span class="pendiente">Institución y año de inicio.</span></li>
+        <li><span class="obra"><span class="pendiente">Doctorado</span></span><span class="pendiente">Universidad, año, título de la tesis y director.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contacto" aria-labelledby="t-con">
+    <h2 id="t-con">Contacto</h2>
+    <div class="contenido">
+      <!-- EDITAR: correo institucional y perfiles académicos -->
+      <p><span class="pendiente">Correo institucional</span></p>
+      <p><span class="pendiente">Perfiles: ORCID, Google Scholar, arXiv, ResearchGate</span></p>
+    </div>
+  </section>
+</main>
+
+<footer>Página en construcción.</footer>
+
+<script>
+(function(){
+  const svg=document.getElementById('disco'), NS='http://www.w3.org/2000/svg', a=0.3, S=Math.atanh(a);
+  const el=(t,at,p)=>{const e=document.createElementNS(NS,t);for(const k in at)e.setAttribute(k,at[k]);(p||svg).appendChild(e);return e};
+  // Flujo hiperbólico w_s=(z+t)/(1+tz), t=tanh(s). El iterado n de phi corresponde a s=n*S.
+  const flujo=(x,y,s)=>{const t=Math.tanh(s),dr=1+t*x,di=t*y,nr=x+t,d=dr*dr+di*di;return[(nr*dr+y*di)/d,(y*dr-nr*di)/d]};
+  const curva=(x,y)=>{let d='';for(let s=-6;s<=6;s+=.03){const p=flujo(x,y,s);d+=(d?'L':'M')+p[0].toFixed(4)+' '+(-p[1]).toFixed(4)}return d};
+  el('circle',{r:1,fill:'#1C2B8F'});
+  [-.82,-.62,-.4,-.2,0,.2,.4,.62,.82].forEach(t=>el('path',{d:curva(0,t),fill:'none',stroke:'#6675D6','stroke-width':.006}));
+  const tray=el('path',{fill:'none',stroke:'#FFD21F','stroke-width':.011}), N=10, puntos=[];
+  for(let n=-N;n<=N;n++) if(n) puntos.push([n,el('circle',{fill:'#FFD21F',r:Math.max(.011,.03-Math.abs(n)*.0022)})]);
+  [-1,1].forEach(x=>el('circle',{cx:x,r:.026,fill:'#171C3A'}));
+  const zc=el('circle',{r:.05,fill:'#fff'});
+  const zt=el('text',{fill:'#fff','font-size':.12,'font-style':'italic','font-family':'STIX Two Text, Times New Roman, serif'});zt.textContent='z';
+  let x=-.28,y=.42;
+  function pintar(){
+    tray.setAttribute('d',curva(x,y));
+    puntos.forEach(([n,c])=>{const p=flujo(x,y,n*S);c.setAttribute('cx',p[0]);c.setAttribute('cy',-p[1])});
+    zc.setAttribute('cx',x);zc.setAttribute('cy',-y);
+    zt.setAttribute('x',x-.03);zt.setAttribute('y',-y+(y>.75?.16:-.085));
+  }
+  function mover(nx,ny){const r=Math.hypot(nx,ny),m=.93;if(r>m){nx*=m/r;ny*=m/r}x=nx;y=ny;pintar()}
+  function desde(e){const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());mover(p.x,-p.y)}
+  svg.addEventListener('pointerdown',e=>{svg.setPointerCapture(e.pointerId);desde(e)});
+  svg.addEventListener('pointermove',e=>{if(svg.hasPointerCapture(e.pointerId))desde(e)});
+  svg.addEventListener('keydown',e=>{const d={ArrowLeft:[-.05,0],ArrowRight:[.05,0],ArrowUp:[0,.05],ArrowDown:[0,-.05]}[e.key];if(d){e.preventDefault();mover(x+d[0],y+d[1])}});
+  pintar();
+})();
+</script>
+</body>
+</html>
