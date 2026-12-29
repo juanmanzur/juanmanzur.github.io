@@ -44,6 +44,7 @@ nav a:hover{text-decoration:underline}
 .idioma a{border:1px solid var(--lila);border-radius:.4rem;padding:0 .85rem;line-height:2.25rem;margin-top:.25rem}
 .presentacion,.leyenda{padding-left:max(var(--lado),calc(100% - var(--ancho)/2));padding-right:1.5rem}
 .presentacion{grid-area:2/1;align-self:center;padding-top:2rem;padding-bottom:2rem}
+.foto{display:block;box-sizing:border-box;width:clamp(9rem,12vw,11rem);height:auto;aspect-ratio:1;border:3px solid var(--arena);border-radius:50%;margin:0 0 1.5rem}
 h1{font-size:clamp(2.35rem,5.8vw,4.6rem);line-height:1.02;margin:0 0 1.25rem}
 .presentacion p{margin:0;font-size:clamp(1.0625rem,1.6vw,1.25rem);line-height:1.5;max-width:34rem;text-wrap:pretty}
 .presentacion .cargo{color:var(--arena);font-size:clamp(1rem,1.35vw,1.0625rem);line-height:1.6;margin-bottom:1.25rem}
@@ -120,10 +121,10 @@ footer{background:var(--ciruela);color:var(--lila);padding:0 var(--margen) 2.5re
     </ul>
   </nav>
   <div class="presentacion">
-    <!-- EDITAR: nombre, cargo y frase de presentación -->
+    <!-- EDITAR: foto, nombre, cargo y universidades -->
+    <img class="foto" src="foto.webp" width="176" height="176" alt="Photo of Juan Manzur">
     <h1>Juan Manzur</h1>
     <p class="cargo">Adjunct Professor<br>Universidad del Atlántico and Universidad del Norte, Colombia</p>
-    <p>I study reformulations of the Riemann Hypothesis and weighted composition operators on Hilbert spaces of holomorphic functions.</p>
   </div>
   <div class="relieve"><img src="relieve.svg" alt="Relief of the modulus of the Riemann zeta function, drawn as mountain-shaped lines. The front line drops to zero at seven white dots."></div>
   <p class="leyenda">Relief of \(|\zeta(\sigma+it)|\). The front line is the critical line, \({\sigma=\tfrac12}\), and the white dots are the first seven nontrivial zeros.</p>
@@ -275,7 +276,7 @@ footer{background:var(--ciruela);color:var(--lila);padding:0 var(--margen) 2.5re
       <ul class="lista">
         <li><span class="obra">Universidad del Atlántico</span>Adjunct Professor, February 2025 – present</li>
         <li><span class="obra">Universidad del Norte</span>Adjunct Professor, July 2024 – present</li>
-        <li><span class="obra">Liceo de Cervantes, Barranquilla</span>Full-time teacher, July 2022 – December 2024</li>
+        <li><span class="obra">Colegio Liceo de Cervantes, Barranquilla</span>Full-time teacher, July 2022 – December 2024</li>
         <li><span class="obra">Universidade Estadual de Campinas (UNICAMP), Brazil</span>Graduate teaching assistant, 2019 – 2021</li>
       </ul>
       </div>

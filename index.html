@@ -44,6 +44,7 @@ nav a:hover{text-decoration:underline}
 .idioma a{border:1px solid var(--lila);border-radius:.4rem;padding:0 .85rem;line-height:2.25rem;margin-top:.25rem}
 .presentacion,.leyenda{padding-left:max(var(--lado),calc(100% - var(--ancho)/2));padding-right:1.5rem}
 .presentacion{grid-area:2/1;align-self:center;padding-top:2rem;padding-bottom:2rem}
+.foto{display:block;box-sizing:border-box;width:clamp(9rem,12vw,11rem);height:auto;aspect-ratio:1;border:3px solid var(--arena);border-radius:50%;margin:0 0 1.5rem}
 h1{font-size:clamp(2.35rem,5.8vw,4.6rem);line-height:1.02;margin:0 0 1.25rem}
 .presentacion p{margin:0;font-size:clamp(1.0625rem,1.6vw,1.25rem);line-height:1.5;max-width:34rem;text-wrap:pretty}
 .presentacion .cargo{color:var(--arena);font-size:clamp(1rem,1.35vw,1.0625rem);line-height:1.6;margin-bottom:1.25rem}
@@ -120,10 +121,10 @@ footer{background:var(--ciruela);color:var(--lila);padding:0 var(--margen) 2.5re
     </ul>
   </nav>
   <div class="presentacion">
-    <!-- EDITAR: nombre, cargo y frase de presentación -->
+    <!-- EDITAR: foto, nombre, cargo y universidades -->
+    <img class="foto" src="foto.webp" width="176" height="176" alt="Foto de Juan Manzur">
     <h1>Juan Manzur</h1>
     <p class="cargo">Profesor de cátedra<br>Universidad del Atlántico y Universidad del Norte, Colombia</p>
-    <p>Investigo reformulaciones de la Hipótesis de Riemann y operadores de composición ponderados en espacios de Hilbert de funciones holomorfas.</p>
   </div>
   <div class="relieve"><img src="relieve.svg" alt="Relieve del módulo de la función zeta de Riemann, con líneas en forma de montañas. La línea de adelante baja hasta cero en siete puntos blancos."></div>
   <p class="leyenda">Relieve de \(|\zeta(\sigma+it)|\). La línea de adelante es la recta crítica, \({\sigma=\tfrac12}\), y los puntos blancos son los siete primeros ceros no triviales.</p>
@@ -275,7 +276,7 @@ footer{background:var(--ciruela);color:var(--lila);padding:0 var(--margen) 2.5re
       <ul class="lista">
         <li><span class="obra">Universidad del Atlántico</span>Profesor de cátedra, febrero de 2025 – presente</li>
         <li><span class="obra">Universidad del Norte</span>Profesor de cátedra, julio de 2024 – presente</li>
-        <li><span class="obra">Liceo de Cervantes, Barranquilla</span>Docente de tiempo completo, julio de 2022 – diciembre de 2024</li>
+        <li><span class="obra">Colegio Liceo de Cervantes, Barranquilla</span>Docente de tiempo completo, julio de 2022 – diciembre de 2024</li>
         <li><span class="obra">Universidade Estadual de Campinas (UNICAMP), Brasil</span>Pasantía docente, 2019 – 2021</li>
       </ul>
       </div>
