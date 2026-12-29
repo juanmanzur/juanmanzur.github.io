@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Página personal | Matemáticas</title>
-<meta name="description" content="Página académica personal: investigación, publicaciones y docencia en matemáticas.">
+<title>Juan Manzur | Matemáticas</title>
+<meta name="description" content="Juan Manzur, matemático. Teoría de operadores, dinámica lineal y espacios de funciones analíticas, y su relación con la Hipótesis de Riemann.">
 <!-- Quitar esta línea cuando la página tenga la información definitiva -->
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FFD21F'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%231C2B8F'/%3E%3C/svg%3E">
@@ -87,9 +87,9 @@ footer{padding:1.5rem var(--margen) 2.5rem;color:var(--gris);font-size:1rem}
   <div class="presentacion">
     <div>
       <!-- EDITAR: nombre, cargo y frase de presentación -->
-      <h1><span class="pendiente">Nombre y apellido</span></h1>
+      <h1>Juan Manzur</h1>
       <p><span class="pendiente">Cargo, departamento y universidad.</span></p>
-      <p><span class="pendiente">Una o dos frases sobre el área de las matemáticas en la que trabajas.</span></p>
+      <p>Estudio operadores en espacios de funciones analíticas: su dinámica, sus subespacios invariantes y lo que dicen sobre la Hipótesis de Riemann.</p>
     </div>
     <figure>
       <svg id="disco" viewBox="-1.13 -1.13 2.26 2.26" tabindex="0" role="application"
@@ -104,11 +104,13 @@ footer{padding:1.5rem var(--margen) 2.5rem;color:var(--gris);font-size:1rem}
     <h2 id="t-inv">Investigación</h2>
     <div class="contenido">
       <!-- EDITAR: descripción general y líneas de trabajo -->
-      <p><span class="pendiente">Resumen de tu investigación en un párrafo, para alguien que no es de tu área.</span></p>
+      <p>Trabajo en análisis funcional, en la teoría de operadores sobre espacios de funciones analíticas como los de Hardy, Bergman y Paley–Wiener. En muchos de mis artículos aparecen los operadores de composición ponderados, que componen una función con otra y multiplican el resultado por un peso: \(C_{w,\varphi}f=w\cdot(f\circ\varphi)\).</p>
+      <p>Buena parte de mi trabajo nace de una pregunta: qué puede decir esta teoría sobre la Hipótesis de Riemann. Gracias a los criterios de Nyman–Beurling y Báez-Duarte, la hipótesis equivale a un problema de aproximación en un espacio de Hilbert, y se puede estudiar con vectores cíclicos, subespacios invariantes y operadores concretos.</p>
       <h3>Líneas de trabajo</h3>
       <ul class="lista">
-        <li><span class="obra"><span class="pendiente">Primera línea</span></span><span class="pendiente">Qué problema estudias y por qué interesa.</span></li>
-        <li><span class="obra"><span class="pendiente">Segunda línea</span></span><span class="pendiente">Qué problema estudias y por qué interesa.</span></li>
+        <li><span class="obra">Hipótesis de Riemann y espacios de Hardy</span>La hipótesis se cumple si y solo si el espacio generado por cierta sucesión de funciones \((h_k)_{k\ge 2}\) es denso en \(H^2\). Estudio ese espacio, los operadores que actúan sobre él y versiones del problema en semiplanos.</li>
+        <li><span class="obra">Dinámica lineal</span>Qué le ocurre a una función cuando se le aplica el mismo operador una y otra vez. Me interesan la hiperciclicidad, la mezcla y el caos en los sentidos de Devaney y de Li–Yorke.</li>
+        <li><span class="obra">Operadores de composición ponderados</span>Cómo se leen en el peso \(w\) y en el símbolo \(\varphi\) las propiedades del operador: cuándo es cíclico, de Hilbert–Schmidt, normal o unitario.</li>
       </ul>
     </div>
   </section>
@@ -116,19 +118,54 @@ footer{padding:1.5rem var(--margen) 2.5rem;color:var(--gris);font-size:1rem}
   <section id="publicaciones" aria-labelledby="t-pub">
     <h2 id="t-pub">Publicaciones</h2>
     <div class="contenido">
-      <!-- EDITAR: copiar un bloque <li> por cada trabajo -->
-      <h3>Artículos publicados</h3>
+      <!-- EDITAR: copiar un bloque <li> por cada trabajo, del más reciente al más antiguo -->
+      <h3>Artículo publicado</h3>
       <ul class="lista">
         <li>
-          <span class="obra"><span class="pendiente">Título del artículo</span></span>
-          <span class="pendiente">Autores.</span> <span class="pendiente revista">Revista, volumen, año, páginas.</span>
-          <div class="enlaces apagado"><span class="pendiente">Enlace a la revista</span><span class="pendiente">arXiv</span></div>
-          <details><summary>Resumen</summary><p>Aquí va el resumen del artículo. Se pueden escribir fórmulas, por ejemplo \(C_\varphi f=f\circ\varphi\).</p></details>
+          <a class="obra" href="https://doi.org/10.1016/j.jmaa.2023.127261" lang="en">A weighted composition semigroup related to three open problems</a>
+          Juan Manzur, Waleed Noor y Charles F. Santos. <span class="revista" lang="en">Journal of Mathematical Analysis and Applications</span> 525 (2023), 127261.
+          <div class="enlaces"><a href="https://doi.org/10.1016/j.jmaa.2023.127261">Revista</a><a href="https://arxiv.org/abs/2111.05398">arXiv:2111.05398</a></div>
+          <details><summary>Resumen</summary><p>Estudiamos en \(H^2\) el semigrupo \(W_nf(z)=(1+z+\cdots+z^{n-1})f(z^n)\): sus vectores cíclicos, sus espectros y sus subespacios invariantes y reductores. Varias preguntas básicas sobre este semigrupo resultan equivalentes a la Hipótesis de Riemann, y obtenemos generalizaciones del criterio de Báez-Duarte.</p></details>
         </li>
       </ul>
-      <h3>Preprints y trabajos sometidos</h3>
+      <h3>Preprints</h3>
       <ul class="lista">
-        <li><span class="obra"><span class="pendiente">Título del preprint</span></span><span class="pendiente">Autores, año y enlace a arXiv.</span></li>
+        <li>
+          <a class="obra" href="https://arxiv.org/abs/2612.19951" lang="en">Cyclic and Hilbert–Schmidt weighted composition operators on Paley–Wiener spaces</a>
+          Ben-Hur Eidt, Juan Manzur, Charles F. Santos y Osmar R. Severiano. Preprint, 2026.
+          <div class="enlaces"><a href="https://arxiv.org/abs/2612.19951">arXiv:2612.19951</a><a href="https://arxiv.org/pdf/2612.19951">PDF</a></div>
+          <details><summary>Resumen</summary><p>Determinamos qué operadores de composición ponderados acotados en espacios de Paley–Wiener son de Hilbert–Schmidt, con su norma, y cuáles son cíclicos; ninguno es supercíclico. Como consecuencia, identificamos los que son normales, autoadjuntos, unitarios o complejos simétricos.</p></details>
+        </li>
+        <li>
+          <a class="obra" href="https://arxiv.org/abs/2611.03924" lang="en">A Hardy space approximation supporting zero-free half-planes for the ζ-function</a>
+          Juan Manzur y Gustavo Quintero. Preprint, 2026.
+          <div class="enlaces"><a href="https://arxiv.org/abs/2611.03924">arXiv:2611.03924</a><a href="https://arxiv.org/pdf/2611.03924">PDF</a></div>
+          <details><summary>Resumen</summary><p>Por un teorema de Bagchi, la Hipótesis de Riemann equivale a poder aproximar \(1/s\) con ciertas funciones construidas a partir de \(\zeta\). Estudiamos el desarrollo formal de Möbius en los espacios \(H^2(\mathbb{C}_\alpha)\), donde su convergencia obliga a que \(\zeta\) no tenga ceros en el semiplano \(\mathrm{Re}(s)>\alpha\). Probamos que converge para todo \(\alpha>1\) y calculamos el error hasta \(n=10^6\).</p></details>
+        </li>
+        <li>
+          <a class="obra" href="https://arxiv.org/abs/2610.03568" lang="en">A Hardy-space operator acting on ζ-zeros</a>
+          Juan Manzur y Waleed Noor. Preprint, 2026.
+          <div class="enlaces"><a href="https://arxiv.org/abs/2610.03568">arXiv:2610.03568</a><a href="https://arxiv.org/pdf/2610.03568">PDF</a></div>
+          <details><summary>Resumen</summary><p>Construimos un operador acotado \(T\) en \(H^2\) con la siguiente propiedad: si la clausura del espacio generado por las funciones \(h_k\) es invariante bajo \(T\), entonces se cumple la Hipótesis de Riemann o existe una progresión infinita de ceros de \(\zeta\).</p></details>
+        </li>
+        <li>
+          <a class="obra" href="https://arxiv.org/abs/2603.02442" lang="en">Li–Yorke chaotic weighted composition operators on Hardy and Bergman spaces over the unit disk</a>
+          Carlos F. Álvarez, João R. Carmo y Juan Manzur. Preprint, 2026.
+          <div class="enlaces"><a href="https://arxiv.org/abs/2603.02442">arXiv:2603.02442</a><a href="https://arxiv.org/pdf/2603.02442">PDF</a></div>
+          <details><summary>Resumen</summary><p>Bajo condiciones naturales sobre el espacio, probamos que un operador de composición ponderado es caótico en el sentido de Li–Yorke si y solo si sus potencias no están acotadas uniformemente, y damos el criterio análogo para el caos en media en términos de la acotación absoluta de Cesàro. Aplicamos los resultados a espacios de Hardy y de Bergman con pesos.</p></details>
+        </li>
+        <li>
+          <a class="obra" href="https://arxiv.org/abs/2507.03625" lang="en">On the dynamics of a semigroup and its relation with the Riemann Hypothesis</a>
+          Carlos F. Álvarez y Juan Manzur. Preprint, 2025.
+          <div class="enlaces"><a href="https://arxiv.org/abs/2507.03625">arXiv:2507.03625</a><a href="https://arxiv.org/pdf/2507.03625">PDF</a></div>
+          <details><summary>Resumen</summary><p>Probamos que los adjuntos \(W_n^*\) del semigrupo de composición ponderada, para \(n\ge 2\), son caóticos en el sentido de Devaney, frecuentemente hipercíclicos y mezclantes, y discutimos la relación con la Hipótesis de Riemann y los subespacios invariantes.</p></details>
+        </li>
+        <li>
+          <a class="obra" href="https://arxiv.org/abs/2203.05030" lang="en">Orthogonality questions in the Hardy space related to ζ-zeros</a>
+          Francisco Calderaro, Juan Manzur, Waleed Noor y Charles Santos. Preprint, 2022.
+          <div class="enlaces"><a href="https://arxiv.org/abs/2203.05030">arXiv:2203.05030</a><a href="https://arxiv.org/pdf/2203.05030">PDF</a></div>
+          <details><summary>Resumen</summary><p>Analizamos el complemento ortogonal en \(H^2\) del espacio generado por las funciones \(h_k\): su tamaño y su dimensión dan información sobre los ceros de \(\zeta\). También probamos que esta familia tiene una sucesión biortogonal completa.</p></details>
+        </li>
       </ul>
     </div>
   </section>
