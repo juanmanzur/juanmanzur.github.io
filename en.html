@@ -67,6 +67,7 @@ p{margin:0 0 1rem;text-wrap:pretty}
 .temas li{padding:.3rem 0 .3rem .2rem}
 .temas li::marker{color:var(--coral)}
 .publicaciones>li{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:0 1.75rem;padding:1.5rem 0;color:var(--gris)}
+.ponencias>li{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:0 1.75rem;color:var(--gris)}
 .publicaciones+h3{margin-top:2.5rem}
 .obra{font-weight:600;display:block;line-height:1.35;color:var(--tinta);margin-bottom:.25rem}
 .publicaciones .obra{font-size:1.25rem;text-decoration:none;text-wrap:pretty}
@@ -82,6 +83,7 @@ details p{margin:.4rem 0 0;padding:1rem 1.25rem;background:var(--bruma);color:va
 #contact .lista>li{border-color:#5B3F6C}
 footer{background:var(--ciruela);color:var(--lila);padding:0 var(--margen) 2.5rem;font-size:1rem}
 
+@media (max-width:62rem){nav ul{gap:0 1.1rem}}
 @media (max-width:56rem){
   section{padding-top:3.25rem}
   .columnas{grid-template-columns:minmax(0,1fr)}
@@ -97,7 +99,7 @@ footer{background:var(--ciruela);color:var(--lila);padding:0 var(--margen) 2.5re
   .relieve{height:clamp(19rem,62vw,26rem)}
   .leyenda{padding-bottom:2rem}
 }
-@media (max-width:34rem){.publicaciones>li{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:34rem){.publicaciones>li,.ponencias>li{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.portada,#contact,footer{background:none;color:#000;min-height:0}.presentacion .cargo,.leyenda,#contact a,#contact h3{color:#000}.relieve,nav{display:none}}
 </style>
@@ -110,6 +112,7 @@ footer{background:var(--ciruela);color:var(--lila);padding:0 var(--margen) 2.5re
     <ul>
       <li><a href="#research">Research</a></li>
       <li><a href="#publications">Publications</a></li>
+      <li><a href="#talks">Talks</a></li>
       <li><a href="#teaching">Teaching</a></li>
       <li><a href="#background">Background</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -226,6 +229,29 @@ footer{background:var(--ciruela);color:var(--lila);padding:0 var(--margen) 2.5re
     </div>
   </section>
 
+  <section id="talks" aria-labelledby="t-tal">
+    <h2 id="t-tal">Talks</h2>
+    <!-- EDITAR: igual que Ponencias en index.html -->
+    <ul class="lista ponencias">
+      <li>
+        <span>2026</span>
+        <div><span class="obra" lang="es">Una aproximación en espacios de Hardy que sustenta semiplanos libres de ceros para la función zeta de Riemann</span>XXII Encuentro Internacional de Matemáticas (EIMAT), Universidad del Atlántico, Colombia.</div>
+      </li>
+      <li>
+        <span>2025</span>
+        <div><span class="obra" lang="es">Un semigrupo de operadores de composición ponderada relacionados a la Hipótesis de Riemann</span>XXIV Colombian Congress of Mathematics, Universidad Tecnológica de Pereira, Colombia.</div>
+      </li>
+      <li>
+        <span>2021</span>
+        <div><span class="obra">A semigroup related to the Riemann hypothesis</span>XIV Encontro Nacional de Análise Matemática e Aplicações (ENAMA), Brazil, held online.</div>
+      </li>
+      <li>
+        <span>2019</span>
+        <div><span class="obra" lang="pt">O critério de Báez-Duarte e alguns espaços de Hilbert de funções holomorfas</span>XIII Encontro Nacional de Análise Matemática e Aplicações (ENAMA), Universidade Federal de Santa Catarina, Brazil.</div>
+      </li>
+    </ul>
+  </section>
+
   <section id="teaching" aria-labelledby="t-doc">
     <h2 id="t-doc">Teaching</h2>
     <div class="columnas">
@@ -256,8 +282,8 @@ footer{background:var(--ciruela);color:var(--lila);padding:0 var(--margen) 2.5re
       <div>
       <h3>Education</h3>
       <ul class="lista">
-        <li><span class="obra">PhD in Mathematics, 2018 – 2022</span>Universidade Estadual de Campinas (UNICAMP), Brazil. Thesis: <i>A weighted composition semigroup related to the Riemann hypothesis</i>. Advisor: Waleed Noor.</li>
-        <li><span class="obra">Master’s in Mathematics, 2016 – 2018</span>Universidade Estadual de Campinas (UNICAMP), Brazil. Master’s thesis: <i lang="pt">A abordagem de Nyman–Beurling para a hipótese de Riemann</i>. Advisor: Waleed Noor.</li>
+        <li><span class="obra">PhD in Mathematics, 2018 – 2022</span>Universidade Estadual de Campinas (UNICAMP), Brazil. Thesis: <a href="https://hdl.handle.net/20.500.12733/3599"><i>A weighted composition semigroup related to the Riemann hypothesis</i></a>. Advisor: Waleed Noor.</li>
+        <li><span class="obra">Master’s in Mathematics, 2016 – 2018</span>Universidade Estadual de Campinas (UNICAMP), Brazil. Master’s thesis: <a href="https://hdl.handle.net/20.500.12733/1633233"><i lang="pt">A abordagem de Nyman–Beurling para a hipótese de Riemann</i></a>. Advisor: Waleed Noor.</li>
         <li><span class="obra">Bachelor’s in Mathematics, 2016</span>Universidad del Atlántico, Colombia. Undergraduate thesis: <i lang="es">Marcos en los espacios de Krein. Estudio comparativo con los espacios de Hilbert</i>. Advisor: Boris Lora Castro.</li>
       </ul>
       </div>
