@@ -23,8 +23,7 @@
 :root{
   --ciruela:#341B43; --tinta:#2B1836; --gris:#66546F; --linea:#DDD0E3; --bruma:#F5F0F7; --coral:#A8384A; --arena:#F3C9A6; --lila:#D9C8E2;
   --titulos:"Young Serif",Georgia,serif; --texto:"Work Sans",Arial,sans-serif;
-  --lado:clamp(1.25rem,6vw,5rem); --ancho:72rem;
-  --margen:max(var(--lado),calc(50% - var(--ancho)/2));
+  --margen:clamp(1.5rem,5vw,5rem); --ancho:60rem;
 }
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:1rem}
@@ -34,26 +33,28 @@ a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--coral);outline-offset:3px}
 h1,h2{font-family:var(--titulos);font-weight:400}
 
-.portada{background:var(--ciruela);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;min-height:clamp(36rem,92vh,50rem)}
-.portada :focus-visible,#contact :focus-visible{outline-color:var(--arena)}
-nav{grid-area:1/1/2/3;z-index:1;padding:1.25rem var(--margen) 0}
-nav ul{display:flex;flex-wrap:wrap;gap:0 1.75rem;list-style:none;margin:0;padding:0}
-nav a{color:#fff;text-decoration:none;font-size:1rem;font-weight:500;line-height:2.75rem;display:block}
+/* columna fija a la izquierda y contenido a la derecha */
+body{display:grid;grid-template-columns:clamp(20rem,22vw,24rem) minmax(0,1fr)}
+.columna{background:var(--ciruela);color:#fff;position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden auto;display:flex;flex-direction:column;padding:2.25rem 1.75rem 0}
+.columna :focus-visible{outline-color:var(--arena)}
+.foto{display:block;width:11rem;height:auto;aspect-ratio:1;border:3px solid var(--arena);border-radius:50%;margin:0 0 1.35rem}
+h1{font-size:2.25rem;line-height:1.05;margin:0 0 .4rem}
+.cargo{color:var(--arena);margin:0;font-size:1.0625rem}
+.datos{list-style:none;margin:1.35rem 0 0;padding:0;font-size:.9375rem;line-height:1.95rem}
+.perfiles{margin-top:.75rem}
+.columna a{color:#fff;overflow-wrap:anywhere}
+.relieve{flex:1 0 7rem;position:relative;margin:1rem -1.75rem 0;overflow:hidden}
+.relieve img{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+nav{padding:1.5rem var(--margen) 0}
+nav ul{display:flex;flex-wrap:wrap;gap:0 1.75rem;list-style:none;margin:0;padding:0;max-width:var(--ancho)}
+nav a{color:var(--ciruela);text-decoration:none;font-size:1rem;font-weight:500;line-height:2.75rem;display:block}
 nav a:hover{text-decoration:underline}
 .idioma{margin-left:auto}
-.idioma a{border:1px solid var(--lila);border-radius:.4rem;padding:0 .85rem;line-height:2.25rem;margin-top:.25rem}
-.presentacion,.leyenda{padding-left:max(var(--lado),calc(100% - var(--ancho)/2));padding-right:1.5rem}
-.presentacion{grid-area:2/1;align-self:center;padding-top:2rem;padding-bottom:2rem}
-.foto{display:block;box-sizing:border-box;width:clamp(9rem,12vw,11rem);height:auto;aspect-ratio:1;border:3px solid var(--arena);border-radius:50%;margin:0 0 1.5rem}
-h1{font-size:clamp(2.35rem,5.8vw,4.6rem);line-height:1.02;margin:0 0 1.25rem}
-.presentacion p{margin:0;font-size:clamp(1.0625rem,1.6vw,1.25rem);line-height:1.5;max-width:34rem;text-wrap:pretty}
-.presentacion .cargo{color:var(--arena);font-size:clamp(1rem,1.35vw,1.0625rem);line-height:1.6;margin-bottom:1.25rem}
-.relieve{grid-area:1/2/4/3;position:relative}
-.relieve img{position:absolute;inset:0;width:100%;height:100%;display:block}
-.leyenda{grid-area:3/1;margin:0;padding-bottom:2.5rem;color:var(--lila);font-size:1rem;line-height:1.5}
+.idioma a{border:1px solid var(--ciruela);border-radius:.4rem;padding:0 .85rem;line-height:2.25rem;margin-top:.25rem}
 
-section{padding:4.5rem var(--margen) 0}
-#background{padding-bottom:5rem}
+section{padding:3.5rem var(--margen) 0}
+section>*{max-width:var(--ancho)}
 .nombre{color:var(--gris);font-size:1rem;margin:-.75rem 0 1.75rem}
 h2{font-size:2.125rem;line-height:1.1;margin:0 0 1.5rem}
 h3{font-size:1.125rem;line-height:1.3;margin:0 0 .75rem;font-weight:600}
@@ -78,37 +79,58 @@ p{margin:0 0 1rem;text-wrap:pretty}
 summary{cursor:pointer;font-size:1rem;font-weight:500;line-height:2.25rem;color:var(--coral);width:max-content;max-width:100%}
 details p{margin:.4rem 0 0;padding:1rem 1.25rem;background:var(--bruma);color:var(--tinta);font-size:1.0625rem;max-width:52rem}
 
-#contact{background:var(--ciruela);color:#fff;padding-bottom:3rem}
-#contact a{color:#fff;overflow-wrap:anywhere}
-#contact h3{color:var(--arena)}
-#contact .lista>li{border-color:#5B3F6C}
-footer{background:var(--ciruela);color:var(--lila);padding:0 var(--margen) 2.5rem;font-size:1rem}
+main section:first-child .columnas{grid-template-columns:minmax(0,1fr);gap:2rem}
+main section:first-child p{max-width:48rem}
+footer{color:var(--gris);padding:3.5rem var(--margen) 2.5rem;font-size:1rem}
+footer p{max-width:44rem;margin:0 0 .5rem}
 
-@media (max-width:62rem){nav ul{gap:0 1.1rem}}
-@media (max-width:56rem){
-  section{padding-top:3.25rem}
-  .columnas{grid-template-columns:minmax(0,1fr)}
-}
-/* solo en pantallas de celular el relieve pasa debajo del texto */
-@media (max-width:39rem){
-  h1{font-size:2.9rem}
-  .portada{grid-template-columns:minmax(0,1fr);grid-template-rows:none;min-height:0}
-  nav,.presentacion,.relieve,.leyenda{grid-area:auto}
+@media (max-width:72rem){.columnas{grid-template-columns:minmax(0,1fr)}nav ul{gap:0 1.1rem}}
+/* en celular la columna pasa arriba */
+@media (max-width:52rem){
+  body{display:block}
+  .columna{position:static;height:auto;padding:1.5rem 1.5rem 0}
+  .presentacion{display:flex;align-items:center;gap:1.25rem}
+  .foto{width:6.5rem;margin:0}
+  h1{font-size:clamp(1.7rem,7.6vw,2.25rem)}
+  .perfiles{display:flex;flex-wrap:wrap;gap:0 1.4rem;margin-top:.25rem}
+  .relieve{height:8rem;flex:none;margin:1rem -1.5rem 0}
   nav{padding-top:.75rem}
-  .presentacion,.leyenda{padding-left:var(--lado);padding-right:var(--lado)}
-  .presentacion{padding-bottom:0}
-  .relieve{height:clamp(19rem,62vw,26rem)}
-  .leyenda{padding-bottom:2rem}
+  nav ul{gap:0 1rem}
+  nav a{font-size:.9375rem}
+  .idioma a{padding:0 .6rem}
+  section{padding-top:2.75rem}
 }
 @media (max-width:34rem){.publicaciones>li,.ponencias>li{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.portada,#contact,footer{background:none;color:#000;min-height:0}.presentacion .cargo,.leyenda,#contact a,#contact h3{color:#000}.relieve,nav{display:none}}
+@media print{body{display:block}.columna{position:static;height:auto;background:none;color:#000}.columna a,.cargo{color:#000}.relieve,nav{display:none}}
 </style>
 </head>
 <body>
 <!-- Versión en inglés de index.html: al cambiar un texto aquí, cambiarlo también allá -->
 
-<header class="portada">
+<header class="columna">
+  <div class="presentacion">
+    <!-- EDITAR: foto, nombre y profesión -->
+    <img class="foto" src="foto.webp" width="176" height="176" alt="Photo of Juan Manzur">
+    <div>
+      <h1>Juan Manzur</h1>
+      <p class="cargo">Mathematician</p>
+    </div>
+  </div>
+  <!-- EDITAR: correos y perfiles; están también en la sección Contact -->
+  <ul class="datos">
+    <li><a href="mailto:jcmanzur@mail.uniatlantico.edu.co">jcmanzur@mail.uniatlantico.edu.co</a></li>
+    <li><a href="mailto:jcmanzur@uninorte.edu.co">jcmanzur@uninorte.edu.co</a></li>
+  </ul>
+  <ul class="datos perfiles">
+    <li><a href="https://scholar.google.com/citations?user=HHnM_fYAAAAJ&amp;hl=en">Google Scholar</a></li>
+    <li><a href="https://orcid.org/0000-0003-3659-6574">ORCID</a></li>
+    <li><a href="https://arxiv.org/search/?query=Manzur%2C+Juan&amp;searchtype=author">arXiv</a></li>
+  </ul>
+  <div class="relieve"><img src="relieve.svg" alt="Relief of the modulus of the Riemann zeta function, drawn as mountain-shaped lines. The front line drops to zero at seven white dots."></div>
+</header>
+
+<div class="contenido">
   <nav aria-label="Sections">
     <ul>
       <li><a href="#research">Research</a></li>
@@ -120,15 +142,6 @@ footer{background:var(--ciruela);color:var(--lila);padding:0 var(--margen) 2.5re
       <li class="idioma"><a href="./" lang="es" hreflang="es">Español</a></li>
     </ul>
   </nav>
-  <div class="presentacion">
-    <!-- EDITAR: foto, nombre y profesión -->
-    <img class="foto" src="foto.webp" width="176" height="176" alt="Photo of Juan Manzur">
-    <h1>Juan Manzur</h1>
-    <p class="cargo">Mathematician</p>
-  </div>
-  <div class="relieve"><img src="relieve.svg" alt="Relief of the modulus of the Riemann zeta function, drawn as mountain-shaped lines. The front line drops to zero at seven white dots."></div>
-  <p class="leyenda">Relief of \(|\zeta(\sigma+it)|\). The front line is the critical line, \({\sigma=\tfrac12}\), and the white dots are the first seven nontrivial zeros.</p>
-</header>
 
 <main>
   <section id="research" aria-labelledby="t-inv">
@@ -136,8 +149,8 @@ footer{background:var(--ciruela);color:var(--lila);padding:0 var(--margen) 2.5re
     <div class="columnas">
       <!-- EDITAR: descripción general y línea de investigación -->
       <div>
-      <p>I work on the connection between operator theory and the Riemann Hypothesis, starting from the Nyman–Beurling and Báez-Duarte criteria in Hardy spaces.</p>
-      <p>I also study dynamical properties of composition operators and weighted composition operators on Hilbert spaces of holomorphic functions, such as the Hardy, weighted Bergman and Paley–Wiener spaces.</p>
+      <p>I study problems that connect operator theory, complex analysis and analytic number theory. My main tools are Hilbert spaces of holomorphic functions, such as the Hardy, weighted Bergman and Paley–Wiener spaces, and the operators acting on them.</p>
+      <p>On the one hand, I work on the Riemann Hypothesis through the Nyman–Beurling and Báez-Duarte criteria, which allow it to be seen as an approximation problem in Hardy spaces. On the other, I study dynamical properties of composition operators and weighted composition operators.</p>
       </div>
       <div>
       <h3>Research area</h3>
@@ -314,7 +327,11 @@ footer{background:var(--ciruela);color:var(--lila);padding:0 var(--margen) 2.5re
   </section>
 </main>
 
-<footer>Last updated: December 2026.</footer>
+<footer>
+  <p>The line drawing is the relief of \(|\zeta(\sigma+it)|\). The front line is the critical line, \({\sigma=\tfrac12}\), and the white dots are the first seven nontrivial zeros.</p>
+  <p>Last updated: December 2026.</p>
+</footer>
+</div>
 
 </body>
 </html>
